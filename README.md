@@ -45,7 +45,7 @@ A free security scanner for APIs, MCP servers and LLM endpoints. It checks wheth
 A free camera for Android that shows you where the photo is. Point it at the whole scene and tap once, and a frame appears around the best picture in it. It works without internet and without an account.
 
 <p>
-  <a href="https://github.com/mdhaarishussain/find-your-shot/releases"><img src="https://img.shields.io/github/v/release/mdhaarishussain/find-your-shot?style=flat-square&label=release&labelColor=1c2233&color=f5e198&cacheSeconds=300" alt="Latest release"></a>
+  <a href="https://github.com/mdhaarishussain/find-your-shot/releases"><img src="https://img.shields.io/github/v/release/mdhaarishussain/find-your-shot?include_prereleases&style=flat-square&label=release&labelColor=1c2233&color=f5e198&cacheSeconds=300" alt="Latest release"></a>
   <a href="https://github.com/mdhaarishussain/find-your-shot/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-f5e198?style=flat-square&labelColor=1c2233" alt="License: GPL-3.0"></a>
   <img src="https://img.shields.io/badge/android-10%20and%20later-f5e198?style=flat-square&labelColor=1c2233" alt="Android 10 and later">
 </p>
@@ -81,7 +81,7 @@ Two of our maps are open source:
 ## More projects
 
 - **[Sentinel](https://github.com/SKfaizan-786/sentinel-devops-agent)** watches your services, asks an AI model for the cause when one fails, and can restart or scale it. I co-created it and led the dashboard.
-- **[Heartisans](https://github.com/Heartisans/Heartisans1)** is a marketplace for Indian artisans with live auctions and AI-assisted pricing, built by a team of four. It made the top 10 at SAP Hackfest '25.
+- **[Heartisans](https://github.com/Heartisans/Heartisans1)** is a marketplace for Indian artisans with live auctions and AI-assisted pricing, built by a team of four for SAP Hackfest '25.
 - **[Poseit](https://github.com/mdhaarishussain/Poseit)** is an Android camera that shows you a pose to copy. I'm rebuilding it, and the new version isn't out yet.
 
 ## Research
@@ -91,7 +91,7 @@ Two of our maps are open source:
 
 ## Along the way
 
-- Top 10 and a Special Award at SAP Hackfest '25, from 5,298 teams
+- Top 10 of 5,298 teams and a Special Award at SAP Hackfest '25, with Heartisans
 - Hult Prize India Nationals at IIT Bombay with Bondhu, 2026
 - Top Project Admin in the open-source programme Apertre 3.0, for Chaos Kitten and Sentinel, 2026
 - AWS AI & ML Scholar, 2025
