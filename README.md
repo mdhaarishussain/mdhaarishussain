@@ -64,7 +64,7 @@ A free Android camera that shows you where the photo is. Tap once, then follow t
 I lead the AI engineering, and I'm the main author of Carbon Intel and FloraScope.
 
 <table>
-  <tr><td width="220"><a href="https://intel.floracarbon.ai"><b>Carbon Intel</b></a></td><td width="626">Drafts carbon project documents, with a citation for every claim.</td></tr>
+  <tr><td width="236"><a href="https://intel.floracarbon.ai"><b>Carbon Intel</b></a></td><td width="610">Drafts carbon project documents, with a citation for every claim.</td></tr>
   <tr><td><a href="https://scope.floracarbon.ai"><b>FloraScope</b></a></td><td>Checks a piece of land against satellite records.</td></tr>
   <tr><td><a href="https://trace.floracarbon.ai"><b>FloraTrace</b></a></td><td>The field app for mapping plots and tagging trees.</td></tr>
   <tr><td><a href="https://map.floracarbon.ai"><b>Open Carbon Map</b></a></td><td>11,000+ project records from seven carbon registries. <a href="https://github.com/Flora-Carbon-AI/open-carbon-map">Source</a></td></tr>
@@ -74,7 +74,7 @@ I lead the AI engineering, and I'm the main author of Carbon Intel and FloraScop
 ### More projects
 
 <table>
-  <tr><td width="220"><a href="https://github.com/SKfaizan-786/sentinel-devops-agent"><b>Sentinel</b></a></td><td width="626">Finds out why a service failed, then restarts it. I led the dashboard.</td></tr>
+  <tr><td width="236"><a href="https://github.com/SKfaizan-786/sentinel-devops-agent"><b>Sentinel</b></a></td><td width="610">Finds out why a service failed, then restarts it. I led the dashboard.</td></tr>
   <tr><td><a href="https://github.com/Heartisans/Heartisans1"><b>Heartisans</b></a></td><td>A marketplace for Indian artisans. Top 10 of 5,298 at SAP Hackfest '25.</td></tr>
   <tr><td><a href="https://github.com/mdhaarishussain/Poseit"><b>Poseit</b></a></td><td>An Android camera that shows you a pose to copy. Being rebuilt.</td></tr>
   <tr><td><b>Apertre 3.0</b></td><td>Top Project Admin: 256 pull requests from 25 contributors.</td></tr>
@@ -83,7 +83,7 @@ I lead the AI engineering, and I'm the main author of Carbon Intel and FloraScop
 ### Published research
 
 <table>
-  <tr><td width="220">4N6 magazine, 2025</td><td width="626"><a href="https://www.researchgate.net/publication/399165761_Forensic_Detection_of_Deepfakes_Using_Convolutional_Neural_Networks">Forensic Detection of Deepfakes Using Convolutional Neural Networks</a></td></tr>
+  <tr><td width="236">4N6 magazine, 2025</td><td width="610"><a href="https://www.researchgate.net/publication/399165761_Forensic_Detection_of_Deepfakes_Using_Convolutional_Neural_Networks">Forensic Detection of Deepfakes Using Convolutional Neural Networks</a></td></tr>
   <tr><td>NSCADF '25 proceedings</td><td><a href="https://www.researchgate.net/publication/399160254_Influenza_Outbreak_Prediction_System_for_Real_Time_Monitoring">Influenza Outbreak Prediction System for Real Time Monitoring</a> (main author)</td></tr>
 </table>
 
