@@ -18,10 +18,10 @@ A free security scanner for APIs, MCP servers and LLM endpoints. Every finding c
 
 <a href="https://github.com/Last-Neuron/chaos-kitten">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/projects/chaos-kitten-dark-phone.svg">
-    <source media="(max-width: 600px)" srcset="./assets/projects/chaos-kitten-light-phone.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/chaos-kitten-dark.svg">
-    <img src="./assets/projects/chaos-kitten-light.svg" width="100%" alt="Chaos Kitten scanning its practice API: 27 findings from 1,418 requests. It opens one of them, broken object level authorization: GET /api/users/2 answered 200 OK, so user_b read another user's object, while an anonymous request was refused.">
+    <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="./assets/projects/chaos-kitten-dark.svg">
+    <source media="(min-width: 601px)" srcset="./assets/projects/chaos-kitten-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/chaos-kitten-dark-phone.svg">
+    <img src="./assets/projects/chaos-kitten-light-phone.svg" width="100%" alt="Chaos Kitten scanning its practice API: 27 findings from 1,418 requests. It opens one of them, broken object level authorization: GET /api/users/2 answered 200 OK, so user_b read another user's object, while an anonymous request was refused.">
   </picture>
 </a>
 
@@ -34,10 +34,10 @@ An AI companion for adults. A short quiz tells it how to talk to you.<br>
 
 <a href="https://heybondhu.tech">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/projects/bondhu-dark-phone.webp">
-    <source media="(max-width: 600px)" srcset="./assets/projects/bondhu-light-phone.webp">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/bondhu-dark.webp">
-    <img src="./assets/projects/bondhu-light.webp" width="100%" alt="The example chat on Bondhu's website, with what Bondhu remembers on one side and the quiz results on the other. Bondhu, a small green pixel character, sits on top.">
+    <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="./assets/projects/bondhu-dark.webp">
+    <source media="(min-width: 601px)" srcset="./assets/projects/bondhu-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/bondhu-dark-phone.webp">
+    <img src="./assets/projects/bondhu-light-phone.webp" width="100%" alt="The example chat on Bondhu's website, with what Bondhu remembers on one side and the quiz results on the other. Bondhu, a small green pixel character, sits on top.">
   </picture>
 </a>
 
@@ -50,10 +50,10 @@ A free Android camera that shows you where the photo is. Tap once, then follow t
 
 <a href="https://github.com/mdhaarishussain/find-your-shot">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/projects/find-your-shot-dark-phone.webp">
-    <source media="(max-width: 600px)" srcset="./assets/projects/find-your-shot-light-phone.webp">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/find-your-shot-dark.webp">
-    <img src="./assets/projects/find-your-shot-light.webp" width="100%" alt="Three camera views from the app. A frame sits around a golden tree while the app says Turn right, then A touch up, then That's it.">
+    <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="./assets/projects/find-your-shot-dark.webp">
+    <source media="(min-width: 601px)" srcset="./assets/projects/find-your-shot-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/find-your-shot-dark-phone.webp">
+    <img src="./assets/projects/find-your-shot-light-phone.webp" width="100%" alt="Three camera views from the app. A frame sits around a golden tree while the app says Turn right, then A touch up, then That's it.">
   </picture>
 </a>
 
@@ -64,7 +64,7 @@ A free Android camera that shows you where the photo is. Tap once, then follow t
 I lead the AI engineering, and I'm the main author of Carbon Intel and FloraScope.
 
 <table>
-  <tr><td width="26%"><a href="https://intel.floracarbon.ai"><b>Carbon Intel</b></a></td><td width="74%">Drafts carbon project documents, with a citation for every claim.</td></tr>
+  <tr><td width="220"><a href="https://intel.floracarbon.ai"><b>Carbon Intel</b></a></td><td width="626">Drafts carbon project documents, with a citation for every claim.</td></tr>
   <tr><td><a href="https://scope.floracarbon.ai"><b>FloraScope</b></a></td><td>Checks a piece of land against satellite records.</td></tr>
   <tr><td><a href="https://trace.floracarbon.ai"><b>FloraTrace</b></a></td><td>The field app for mapping plots and tagging trees.</td></tr>
   <tr><td><a href="https://map.floracarbon.ai"><b>Open Carbon Map</b></a></td><td>11,000+ project records from seven carbon registries. <a href="https://github.com/Flora-Carbon-AI/open-carbon-map">Source</a></td></tr>
@@ -74,7 +74,7 @@ I lead the AI engineering, and I'm the main author of Carbon Intel and FloraScop
 ### More projects
 
 <table>
-  <tr><td width="26%"><a href="https://github.com/SKfaizan-786/sentinel-devops-agent"><b>Sentinel</b></a></td><td width="74%">Finds out why a service failed, then restarts it. I led the dashboard.</td></tr>
+  <tr><td width="220"><a href="https://github.com/SKfaizan-786/sentinel-devops-agent"><b>Sentinel</b></a></td><td width="626">Finds out why a service failed, then restarts it. I led the dashboard.</td></tr>
   <tr><td><a href="https://github.com/Heartisans/Heartisans1"><b>Heartisans</b></a></td><td>A marketplace for Indian artisans. Top 10 of 5,298 at SAP Hackfest '25.</td></tr>
   <tr><td><a href="https://github.com/mdhaarishussain/Poseit"><b>Poseit</b></a></td><td>An Android camera that shows you a pose to copy. Being rebuilt.</td></tr>
   <tr><td><b>Apertre 3.0</b></td><td>Top Project Admin: 256 pull requests from 25 contributors.</td></tr>
@@ -83,7 +83,7 @@ I lead the AI engineering, and I'm the main author of Carbon Intel and FloraScop
 ### Published research
 
 <table>
-  <tr><td width="26%">4N6 magazine, 2025</td><td width="74%"><a href="https://www.researchgate.net/publication/399165761_Forensic_Detection_of_Deepfakes_Using_Convolutional_Neural_Networks">Forensic Detection of Deepfakes Using Convolutional Neural Networks</a></td></tr>
+  <tr><td width="220">4N6 magazine, 2025</td><td width="626"><a href="https://www.researchgate.net/publication/399165761_Forensic_Detection_of_Deepfakes_Using_Convolutional_Neural_Networks">Forensic Detection of Deepfakes Using Convolutional Neural Networks</a></td></tr>
   <tr><td>NSCADF '25 proceedings</td><td><a href="https://www.researchgate.net/publication/399160254_Influenza_Outbreak_Prediction_System_for_Real_Time_Monitoring">Influenza Outbreak Prediction System for Real Time Monitoring</a> (main author)</td></tr>
 </table>
 
