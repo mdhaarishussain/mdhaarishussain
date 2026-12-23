@@ -1,9 +1,4 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" width="100%" alt="Md Haaris Hussain. I build AI systems that ship to production, not to a demo day. A pixel squirrel sits on four tiles: the Chaos Kitten, a viewfinder around a tree, the Bondhu mascot and a map pin.">
-  </picture>
-</p>
+<img src="assets/banner.webp" width="100%" alt="Md Haaris Hussain, AI engineer. I build AI systems that ship to production, not to a demo day. Lead AI Engineer at Flora Carbon AI, founder of Bondhu AI, Kolkata, India. Beside the words, a dot-matrix portrait of Haaris, laughing.">
 
 <p align="center">
   <a href="https://mdhaarishussain.dev"><strong>Website</strong></a> &nbsp;·&nbsp;
@@ -11,59 +6,39 @@
   <a href="mailto:mdhaarishussain@gmail.com"><strong>Email</strong></a>
 </p>
 
-I'm an AI engineer in Kolkata: **Lead AI Engineer at [Flora Carbon AI](https://floracarbon.ai)** and the founder of **[Bondhu AI](https://heybondhu.tech)**. On the side I build free, open-source tools.
+I'm the **Lead AI Engineer at [Flora Carbon AI](https://floracarbon.ai)** and the founder of **[Bondhu AI](https://heybondhu.tech)**. On the side I build free, open-source tools.
 
-## Chaos Kitten
+## Open source
 
-<p align="center">
-  <a href="https://github.com/Last-Neuron/chaos-kitten">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/chaos-kitten-dark.svg">
-      <img src="assets/chaos-kitten-light.svg" width="100%" alt="Chaos Kitten: API security testing that knocks things over before attackers do. An orange kitten pushes a vase off a panel of scan results.">
-    </picture>
-  </a>
-</p>
+<a href="https://github.com/Last-Neuron/chaos-kitten"><img src="assets/chaos-kitten.webp" width="100%" alt="Chaos Kitten. Tests your API, MCP server or LLM endpoint, and shows proof. An orange kitten made of dots pushes a vase off the edge."></a>
 
-A free security scanner for APIs, MCP servers and LLM endpoints. It checks whether one user can open another user's data, tries injection attacks and looks for poisoned MCP tools. Every finding comes with the request that proves it.
+**[Chaos Kitten](https://github.com/Last-Neuron/chaos-kitten)** is a free security scanner for APIs, MCP servers and LLM endpoints. It checks whether one user can open another user's data, tries injection attacks and looks for poisoned MCP tools. Every finding comes with the request that proves it.
 
 <p>
-  <a href="https://pypi.org/project/chaos-kitten/"><img src="https://img.shields.io/pypi/v/chaos-kitten?style=flat-square&label=pypi&labelColor=1c2233&color=b5d3f5&cacheSeconds=300" alt="PyPI version"></a>
-  <a href="https://www.npmjs.com/package/chaos-kitten"><img src="https://img.shields.io/npm/v/chaos-kitten?style=flat-square&label=npm&labelColor=1c2233&color=b5d3f5" alt="npm version"></a>
-  <a href="https://github.com/Last-Neuron/chaos-kitten/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-b5d3f5?style=flat-square&labelColor=1c2233" alt="License: MIT"></a>
+  <a href="https://pypi.org/project/chaos-kitten/"><img src="https://img.shields.io/pypi/v/chaos-kitten?style=flat-square&label=pypi&labelColor=0a0a0a&color=b1c803&cacheSeconds=300" alt="PyPI version"></a>
+  <a href="https://www.npmjs.com/package/chaos-kitten"><img src="https://img.shields.io/npm/v/chaos-kitten?style=flat-square&label=npm&labelColor=0a0a0a&color=b1c803" alt="npm version"></a>
+  <a href="https://github.com/Last-Neuron/chaos-kitten/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-b1c803?style=flat-square&labelColor=0a0a0a" alt="License: MIT"></a>
 </p>
 
 **[Source](https://github.com/Last-Neuron/chaos-kitten)** · **[Live demo](https://chaos-kitten.vercel.app/demo/)** · **[Docs](https://chaos-kitten.vercel.app/docs/)**
 
-## Find Your Shot
+<a href="https://github.com/mdhaarishussain/find-your-shot"><img src="assets/find-your-shot.webp" width="100%" alt="Find Your Shot. Shows you where the photo is. A misty meadow drawn in dots, with a sharp photo of a golden tree inside a frame."></a>
 
-<p align="center">
-  <a href="https://github.com/mdhaarishussain/find-your-shot">
-    <img src="assets/find-your-shot.webp" width="100%" alt="Find Your Shot. You can tell there's a picture here. This camera shows you where. A drawn phone stands in a pale landscape and frames a golden tree.">
-  </a>
-</p>
-
-A free camera for Android that shows you where the photo is. Point it at the whole scene and tap once, and a frame appears around the best picture in it. It works without internet and without an account.
+**[Find Your Shot](https://github.com/mdhaarishussain/find-your-shot)** is a free camera for Android that shows you where the photo is. Point it at the whole scene and tap once, and a frame appears around the best picture in it. It works without internet and without an account.
 
 <p>
-  <a href="https://github.com/mdhaarishussain/find-your-shot/releases"><img src="https://img.shields.io/github/v/release/mdhaarishussain/find-your-shot?include_prereleases&style=flat-square&label=release&labelColor=1c2233&color=f5e198&cacheSeconds=300" alt="Latest release"></a>
-  <a href="https://github.com/mdhaarishussain/find-your-shot/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-f5e198?style=flat-square&labelColor=1c2233" alt="License: GPL-3.0"></a>
-  <img src="https://img.shields.io/badge/android-10%20and%20later-f5e198?style=flat-square&labelColor=1c2233" alt="Android 10 and later">
+  <a href="https://github.com/mdhaarishussain/find-your-shot/releases"><img src="https://img.shields.io/github/v/release/mdhaarishussain/find-your-shot?include_prereleases&style=flat-square&label=release&labelColor=0a0a0a&color=b1c803&cacheSeconds=300" alt="Latest release"></a>
+  <a href="https://github.com/mdhaarishussain/find-your-shot/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-b1c803?style=flat-square&labelColor=0a0a0a" alt="License: GPL-3.0"></a>
+  <img src="https://img.shields.io/badge/android-10%20and%20later-b1c803?style=flat-square&labelColor=0a0a0a" alt="Android 10 and later">
 </p>
 
 **[Source](https://github.com/mdhaarishussain/find-your-shot)** · **[Download](https://github.com/mdhaarishussain/find-your-shot/releases)**
 
-## Bondhu
+## My startup
 
-<p align="center">
-  <a href="https://heybondhu.tech">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/bondhu-dark.svg">
-      <img src="assets/bondhu-light.svg" width="100%" alt="Bondhu. Meet your digital বন্ধু, the Bengali word for friend.">
-    </picture>
-  </a>
-</p>
+<a href="https://heybondhu.tech"><img src="assets/bondhu.webp" width="100%" alt="Bondhu. An AI companion that adapts to your personality. Its round green mascot, made of dots, smiles."></a>
 
-An AI companion for adults that adapts to your personality and remembers some of what you tell it. You can see, correct or delete what it remembers. It's free in early access at **[heybondhu.tech](https://heybondhu.tech)**.
+**[Bondhu](https://heybondhu.tech)** is an AI companion for adults that adapts to your personality and remembers some of what you tell it. You can see, correct or delete what it remembers. It's free in early access at **[heybondhu.tech](https://heybondhu.tech)**.
 
 ## At Flora Carbon AI
 
@@ -72,6 +47,8 @@ Flora makes software for carbon projects, from the first look at a piece of land
 - **[Carbon Intel](https://intel.floracarbon.ai)** reads a project's evidence, finds the gaps and drafts the documents, with a citation for each claim. I'm its main author.
 - **[FloraScope](https://scope.floracarbon.ai)** checks a piece of land against satellite records before anyone visits. I'm its main author.
 - **[FloraTrace](https://trace.floracarbon.ai)** is the field app for mapping plots and tagging trees. I lead its development.
+
+<a href="https://map.floracarbon.ai"><img src="assets/open-carbon-map.webp" width="100%" alt="Open Carbon Map. Carbon projects worldwide. A world map in dots, brighter where more projects are listed."></a>
 
 Two of our maps are open source:
 
