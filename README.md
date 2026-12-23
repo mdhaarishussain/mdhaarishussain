@@ -1,87 +1,96 @@
 <div align="center">
 
 <!-- Auto-generated from contribution history -->
-<img src="./assets/space-shooter.gif" alt="space shooter" width="100%" />
+<img src="./assets/space-shooter.gif" alt="My contribution graph as a space shooter, redrawn every night" width="100%" />
 
-```
-$ whoami
-→ haaris — lead AI engineer @ Flora Carbon AI · founder, Bondhu AI
+<h3>I build AI systems that sense, reason&nbsp;and&nbsp;act.<br>Then I make them explain&nbsp;themselves.</h3>
 
-$ cat /etc/focus
-→ agentic systems that ship to production, not demos
-→ RAG · multi-agent orchestration · AI security
-```
+Lead AI Engineer at <a href="https://floracarbon.ai"><b>Flora Carbon AI</b></a> &nbsp;·&nbsp; Founder&nbsp;of&nbsp;<a href="https://heybondhu.tech"><b>Bondhu&nbsp;AI</b></a> &nbsp;·&nbsp; AWS&nbsp;AI&nbsp;&amp;&nbsp;ML&nbsp;Scholar
 
-<br/>
-
-<img src="https://img.shields.io/badge/AWS-AI_ML_SCHOLAR-FF9900?style=for-the-badge&labelColor=0D1117&logo=amazonaws&logoColor=FF9900"/>
-<img src="https://img.shields.io/badge/SAP-HACKFEST_TOP_10-0FAAFF?style=for-the-badge&labelColor=0D1117&logo=sap&logoColor=0FAAFF"/>
-&nbsp;
-<img src="https://komarev.com/ghpvc/?username=mdhaarishussain&style=flat-square&color=00FF41&label=views"/>
+<a href="https://mdhaarishussain.dev">Website</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/mdhaarishussain">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.researchgate.net/profile/Md-Haaris-Hussain">ResearchGate</a> &nbsp;·&nbsp; <a href="mailto:mdhaarishussain@gmail.com">Email</a>
 
 </div>
 
----
+### [Chaos Kitten](https://github.com/Last-Neuron/chaos-kitten)
 
-## Now
+A free security scanner for APIs, MCP servers and LLM endpoints. Every finding comes with proof.<br>
+`pipx install chaos-kitten` &nbsp;·&nbsp; [Demo](https://chaos-kitten.vercel.app/demo/) &nbsp;·&nbsp; [Docs](https://chaos-kitten.vercel.app/docs/)
 
-**Lead AI Engineer at [Flora Carbon AI](https://floracarbon.ai)** — building the AI and platform layer for forestry carbon markets and climate finance. Most of my commits land here, in private repos.
+<a href="https://github.com/Last-Neuron/chaos-kitten">
+  <picture>
+    <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="./assets/projects/chaos-kitten-dark.svg">
+    <source media="(min-width: 601px)" srcset="./assets/projects/chaos-kitten-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/chaos-kitten-dark-phone.svg">
+    <img src="./assets/projects/chaos-kitten-light-phone.svg" width="100%" alt="Chaos Kitten scanning its practice API: 27 findings from 1,418 requests. It opens one of them, broken object level authorization: GET /api/users/2 answered 200 OK, so user_b read another user's object, while an anonymous request was refused.">
+  </picture>
+</a>
 
----
+<br>
 
-## What I've Built
+### [Bondhu AI](https://heybondhu.tech)
 
-**[Bondhu AI](https://heybondhu.tech)** — Founder. A proactive digital-twin companion for India's therapist gap: a multi-agent system that notices behavioral shifts from entertainment and social signals and checks in before you have to ask. *Pre-incubated by Startup ki Paathshala.*
+An AI companion for adults. A short quiz tells it how to talk to you.<br>
+[Try it free](https://heybondhu.tech) &nbsp;·&nbsp; Early access &nbsp;·&nbsp; One of 85 teams at the Hult Prize India Nationals 2026
 
-**[Chaos Kitten](https://github.com/mdhaarishussain/chaos-kitten)** — Agentic API red-teaming. 20+ attack vectors across OWASP A01 & CWE-200, SARIF reporting, built for the CNCF ecosystem.
+<a href="https://heybondhu.tech">
+  <picture>
+    <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="./assets/projects/bondhu-dark.webp">
+    <source media="(min-width: 601px)" srcset="./assets/projects/bondhu-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/bondhu-dark-phone.webp">
+    <img src="./assets/projects/bondhu-light-phone.webp" width="100%" alt="The example chat on Bondhu's website, with what Bondhu remembers on one side and the quiz results on the other. Bondhu, a small green pixel character, sits on top.">
+  </picture>
+</a>
 
-**[Sentinel](https://github.com/SKfaizan-786/sentinel-devops-agent)** — Autonomous DevOps agent that predicts infrastructure failures and auto-heals services.
+<br>
 
-**[Heartisans](https://github.com/Heartisans/Heartisans1)** `SAP Top 10` — AI sustainability scoring that connects artisans with digital markets.
+### [Find Your Shot](https://github.com/mdhaarishussain/find-your-shot)
 
----
+A free Android camera that shows you where the photo is. Tap once, then follow the frame.<br>
+[Download](https://github.com/mdhaarishussain/find-your-shot/releases/latest) &nbsp;·&nbsp; [How it picks](https://github.com/mdhaarishussain/find-your-shot/blob/main/docs/how-it-picks.md) &nbsp;·&nbsp; Early version, works offline
 
-## Research
+<a href="https://github.com/mdhaarishussain/find-your-shot">
+  <picture>
+    <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="./assets/projects/find-your-shot-dark.webp">
+    <source media="(min-width: 601px)" srcset="./assets/projects/find-your-shot-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/find-your-shot-dark-phone.webp">
+    <img src="./assets/projects/find-your-shot-light-phone.webp" width="100%" alt="Three camera views from the app. A frame sits around a golden tree while the app says Turn right, then A touch up, then That's it.">
+  </picture>
+</a>
 
-| Paper | Venue | Status |
-|-------|-------|--------|
-| **Forensic Detection of Deepfakes Using CNNs** | D4N6 Journal (CyberPeace × MeitY) | `Published` |
-| **Influenza Outbreak Prediction — MSDII-FFNN, 90% precision** | NSCADF 25 | `Defended` |
-| **Explainability in Multimodal Digital-Twin Architectures** | — | `Manuscript` |
-| **Bondhu-Base: Open-Source Emotional Foundation Model** | ANRF AI-SE Mission | `Pre-proposal` |
+<br>
 
----
+### At Flora Carbon AI
 
-## Tech Stack
+I lead the AI engineering, and I'm the main author of Carbon Intel and FloraScope.
 
-<div align="center">
+<table>
+  <tr><td width="265"><a href="https://intel.floracarbon.ai"><b>Carbon Intel</b></a></td><td width="735">Drafts carbon project documents, with a citation for every claim.</td></tr>
+  <tr><td><a href="https://scope.floracarbon.ai"><b>FloraScope</b></a></td><td>Checks a piece of land against satellite records.</td></tr>
+  <tr><td><a href="https://trace.floracarbon.ai"><b>FloraTrace</b></a></td><td>The field app for mapping plots and tagging trees.</td></tr>
+  <tr><td><a href="https://map.floracarbon.ai"><b>Open Carbon Map</b></a></td><td>11,000+ project records from seven carbon registries. <a href="https://github.com/Flora-Carbon-AI/open-carbon-map">Source</a></td></tr>
+  <tr><td><a href="https://atlas.floracarbon.ai"><b>Mangrove Atlas</b></a></td><td>Where mangroves grew, every year from 1985 to 2025. <a href="https://github.com/Flora-Carbon-AI/mangrove-atlas">Source</a></td></tr>
+</table>
 
-![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB)
-![PyTorch](https://img.shields.io/badge/PyTorch-0D1117?style=flat-square&logo=pytorch&logoColor=EE4C2C)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0D1117?style=flat-square&logo=tensorflow&logoColor=FF6F00)
-![OpenAI](https://img.shields.io/badge/OpenAI-0D1117?style=flat-square&logo=openai&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-0D1117?style=flat-square&logo=huggingface&logoColor=FFD21E)
-![pgvector](https://img.shields.io/badge/pgvector-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1)
-![Redis](https://img.shields.io/badge/Redis-0D1117?style=flat-square&logo=redis&logoColor=FF4438)
-![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=009688)
-![Supabase](https://img.shields.io/badge/Supabase-0D1117?style=flat-square&logo=supabase&logoColor=3FCF8E)
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
-![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6)
-![Tailwind](https://img.shields.io/badge/Tailwind-0D1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
-![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED)
-![Kubernetes](https://img.shields.io/badge/K8s-0D1117?style=flat-square&logo=kubernetes&logoColor=326CE5)
+### More projects
 
-</div>
+<table>
+  <tr><td width="265"><a href="https://github.com/SKfaizan-786/sentinel-devops-agent"><b>Sentinel</b></a></td><td width="735">Finds out why a service failed, then restarts it. I led the dashboard.</td></tr>
+  <tr><td><a href="https://github.com/Heartisans/Heartisans1"><b>Heartisans</b></a></td><td>A marketplace for Indian artisans. Top 10 of 5,298 at SAP Hackfest '25.</td></tr>
+  <tr><td><a href="https://github.com/mdhaarishussain/Poseit"><b>Poseit</b></a></td><td>An Android camera that shows you a pose to copy. Being rebuilt.</td></tr>
+  <tr><td><b>Apertre 3.0</b></td><td>Top Project Admin: 256 pull requests from 25 contributors.</td></tr>
+</table>
 
----
+### Published research
 
-<div align="center">
+<table>
+  <tr><td width="265"><b>Deepfakes</b></td><td width="735"><a href="https://www.researchgate.net/publication/399165761_Forensic_Detection_of_Deepfakes_Using_Convolutional_Neural_Networks">Forensic Detection of Deepfakes Using Convolutional Neural Networks</a><br>4N6 magazine, 2025</td></tr>
+  <tr><td><b>Influenza</b></td><td><a href="https://www.researchgate.net/publication/399160254_Influenza_Outbreak_Prediction_System_for_Real_Time_Monitoring">Influenza Outbreak Prediction System for Real Time Monitoring</a><br>NSCADF '25 conference proceedings &nbsp;·&nbsp; Main author</td></tr>
+</table>
 
-*I build AI systems that sense, reason, and act — then I make them explain themselves.*
+### Built with
 
-<a href="https://linkedin.com/in/mdhaarishussain"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/></a>
-<a href="https://www.researchgate.net/profile/Md-Haaris-Hussain"><img src="https://img.shields.io/badge/ResearchGate-0D1117?style=for-the-badge&logo=researchgate&logoColor=00CCBB"/></a>
-<a href="mailto:mdhaarishussain@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335"/></a>
+`Python` `PyTorch` `LangGraph` `Hugging Face` `FastAPI` `Postgres` `pgvector` `Redis` `Supabase` `TypeScript` `Next.js` `Node.js` `Docker`
 
-</div>
+<br>
+
+<div align="center"><sub>The shooter up top is my contribution graph, redrawn nightly.</sub></div>
