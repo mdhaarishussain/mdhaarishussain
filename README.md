@@ -72,7 +72,7 @@ I was also a Top Project Admin in Apertre 3.0, where I managed 269 pull requests
 | Paper | Venue | Status |
 |-------|-------|--------|
 | **[Forensic Detection of Deepfakes Using Convolutional Neural Networks](https://www.researchgate.net/publication/399165761_Forensic_Detection_of_Deepfakes_Using_Convolutional_Neural_Networks)** | Digital Forensics (4N6) magazine, CyberPeace, May 2025 | `Published` |
-| **[Influenza Outbreak Prediction System for Real Time Monitoring](https://www.researchgate.net/publication/399160254_Influenza_Outbreak_Prediction_System_for_Real_Time_Monitoring)** (co-author) | NSCADF '25, April 2025 | `Presented` |
+| **[Influenza Outbreak Prediction System for Real Time Monitoring](https://www.researchgate.net/publication/399160254_Influenza_Outbreak_Prediction_System_for_Real_Time_Monitoring)** (co-author) | NSCADF '25 conference proceedings, April 2025 | `Published` |
 
 ---
 
