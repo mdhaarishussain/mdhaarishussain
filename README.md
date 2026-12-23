@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Auto-generated from contribution history -->
-<img src="./assets/space-shooter.gif" alt="My contribution graph as a space shooter, redrawn every night" width="100%" />
+<img src="./assets/space-shooter.webp" alt="My contribution graph as a space shooter, redrawn every night" width="100%" />
 
 <h3>I build AI systems that sense, reason&nbsp;and&nbsp;act.<br>Then I make them explain&nbsp;themselves.</h3>
 

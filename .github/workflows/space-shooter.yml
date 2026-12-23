@@ -17,11 +17,17 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           output-path: assets/space-shooter.gif
           strategy: random
+      # The page shows the WebP: the same frames at about half the size of the GIF
+      - name: Make the lighter WebP copy
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq webp
+          gif2webp -min_size -m 4 -mt assets/space-shooter.gif -o assets/space-shooter.webp
       - name: Commit & push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/space-shooter.gif
-          git commit -m "chore: update space shooter gif" || exit 0
+          git add assets/space-shooter.gif assets/space-shooter.webp
+          git commit -m "chore: update space shooter" || exit 0
           git pull --rebase origin main
           git push
